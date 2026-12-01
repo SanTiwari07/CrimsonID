@@ -26,7 +26,7 @@ export default {
     { name: "GitHub", logo: "logos/github.svg", url: "https://github.com/SanTiwari07" }
   ],
   engineeringProfiles: [
-    { name: "Devpost", logo: "logos/devpost.svg", url: "https://devpost.com/sanskartiwari-smt" },
+    { name: "Wokwi", logo: "logos/wokwi.svg", url: "https://wokwi.com/makers/santiwari07" },
     { name: "Zenodo", logo: "logos/zenodo.svg", url: "https://zenodo.org/records/20760578", publication: true },
     { name: "LeetCode", logo: "logos/leetcode.svg", url: "https://leetcode.com/u/santiwari07/" },
     { name: "Kaggle", logo: "logos/kaggle.png", url: "https://www.kaggle.com/santiwari07" }

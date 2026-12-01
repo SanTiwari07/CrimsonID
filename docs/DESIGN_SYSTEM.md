@@ -53,7 +53,7 @@ The current card uses charcoal, portfolio red and off-white. Cinematographer Jef
 
 The phone opens with identity and the three main buttons, followed by eight directly visible profile links. View projects takes visitors to the engineering showcase. Contact and QR controls share a separate disclosure. This order applies Apple’s guidance on hierarchy and comfortable touch area. [Apple design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles/) · [Apple button guidance](https://developer.apple.com/design/human-interface-guidelines/buttons)
 
-The white Zenodo wordmark and legacy Kaggle monogram come from first-party assets. GitHub, Devpost, LeetCode, YouTube and Instagram use Simple Icons 16.0.0 artwork. LinkedIn uses the [in] artwork from Simple Icons 11.15.0. Every mark sits beside the platform name. [Zenodo](https://about.zenodo.org/) · [Kaggle](https://www.kaggle.com/static/images/favicon.ico) · [Simple Icons 16.0.0](https://github.com/simple-icons/simple-icons/tree/16.0.0/icons) · [LinkedIn mark](https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/linkedin.svg)
+The white Zenodo wordmark, Wokwi mark and legacy Kaggle monogram come from first-party assets. GitHub, LeetCode, YouTube and Instagram use Simple Icons 16.0.0 artwork. LinkedIn uses the [in] artwork from Simple Icons 11.15.0. Every mark sits beside the platform name. [Zenodo](https://about.zenodo.org/) · [Wokwi](https://wokwi.com/favicon.svg) · [Kaggle](https://www.kaggle.com/static/images/favicon.ico) · [Simple Icons 16.0.0](https://github.com/simple-icons/simple-icons/tree/16.0.0/icons) · [LinkedIn mark](https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/linkedin.svg)
 
 ## Type and spacing
 
