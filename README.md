@@ -10,12 +10,13 @@ CrimsonID compiles a single profile module into a zero-framework static site (`d
 
 Core visitor actions:
 
-- **Explore my work**: Opens the primary portfolio (`https://santiwari07.qzz.io/`).
+- **LinkedIn** and **GitHub** are the first two buttons below the introduction.
+- **Explore my work** opens the primary portfolio (`https://santiwari07.qzz.io/`).
 - **Save contact**: Downloads `sanskar-tiwari.vcf` (vCard 3.0) for direct import into Contacts.
 - **View projects**: Links to the engineering showcase (`https://santiwari07.github.io/`).
 - **Email me**: Opens the default mail client via `mailto:`.
 - **Scan QR**: Scrolls directly to the inline QR code (`#profile-qr`) for camera-to-phone sharing.
-- **Profile directory**: Groups links across **The Network** (LinkedIn, GitHub), **Proof of Work** (Wokwi, Zenodo, LeetCode, Kaggle), and **Building in Public** (YouTube, Instagram).
+- The **profile directory** groups links under **Proof of Work** (Wokwi, Zenodo, LeetCode, Kaggle) and **Building in Public** (YouTube, Instagram).
 
 All links, contact downloads, and the inline QR work without JavaScript. Client-side JS (`assets/card.js`) is limited to hiding broken portrait images if loading fails.
 

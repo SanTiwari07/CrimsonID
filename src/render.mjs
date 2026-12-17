@@ -22,6 +22,10 @@ export function renderCard(profile) {
   } = profile;
 
   const title = name + " - Digital Identity";
+  const primaryProfiles = [
+    { name: "LinkedIn", url: linkedInUrl, logo: "logos/linkedin.svg" },
+    ...professionalProfiles
+  ];
   const description = role + " based in " + city + ". Open my profile, save my contact or find me on other platforms.";
   const preview = new URL(asset + socialPreview, canonicalUrl).href;
   const person = {
@@ -85,12 +89,16 @@ export function renderCard(profile) {
     '<p class="role">' + html(role) + '</p>',
     '<p class="education">PICT Pune · Class of ' + html(graduation) + '</p>',
     '<p class="award">5× Hackathon &amp; Innovation Awardee</p>',
-    '<nav class="actions" aria-label="Primary actions"><a class="action action-primary" href="' +
+    '<nav class="actions" aria-label="Primary actions">',
+    primaryProfiles.map(({ name, url, logo }) =>
+      '<a class="action action-primary" href="' + html(url) + '">' +
+      '<img src="' + asset + html(logo) + '" width="22" height="22" alt="">' + html(name) + '</a>'
+    ).join(""),
+    '<a class="action action-portfolio" href="' +
       html(portfolioUrl) + '">Explore my work</a><a class="action" href="' + asset +
       'sanskar-tiwari.vcf" download>Save contact</a><a class="action" href="' + html(showcaseUrl) +
       '">View projects</a><a class="action" href="mailto:' + html(email) + '">Email me</a><a class="action" href="#profile-qr">Scan QR</a></nav></section>',
-    '<div class="directory"><section class="directory-section network"><h2 class="eyebrow">THE NETWORK</h2>' +
-      linkList([{ name: "LinkedIn", url: linkedInUrl, logo: "logos/linkedin.svg" }, ...professionalProfiles]) + '</section>',
+    '<div class="directory">',
     '<section class="directory-section"><h2 class="eyebrow">PROOF OF WORK</h2>' + linkList(engineeringProfiles) + '</section>',
     '<section class="directory-section"><h2 class="eyebrow">BUILDING IN PUBLIC</h2>' + linkList(socialProfiles) + '</section>',
     '<section class="directory-section" id="profile-qr" aria-labelledby="qr-title"><h2 class="eyebrow" id="qr-title">Scan to open profile</h2>',
