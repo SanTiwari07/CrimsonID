@@ -1,6 +1,6 @@
 # CrimsonID
 
-Static NFC visiting card and digital identity page for Sanskar Tiwari, built with a racing-red editorial cover, direct contact and portfolio actions, an inline QR code, and a categorized profile directory.
+Static NFC visiting card for Sanskar Tiwari with direct links to professional profiles, social channels, projects, and email.
 
 Production target: `https://santiwari07.qzz.io/card`
 
@@ -12,13 +12,12 @@ Core visitor actions:
 
 - **LinkedIn** and **GitHub** are the first two buttons below the introduction.
 - **Explore my work** opens the primary portfolio (`https://santiwari07.qzz.io/`).
-- **Save contact**: Downloads `sanskar-tiwari.vcf` (vCard 3.0) for direct import into Contacts.
-- **View projects**: Links to the engineering showcase (`https://santiwari07.github.io/`).
-- **Email me**: Opens the default mail client via `mailto:`.
-- **Scan QR**: Scrolls directly to the inline QR code (`#profile-qr`) for camera-to-phone sharing.
-- The **profile directory** groups links under **Proof of Work** (Wokwi, Zenodo, LeetCode, Kaggle) and **Building in Public** (YouTube, Instagram).
+- **YouTube** and **Instagram** sit side by side immediately below the portfolio button.
+- **View projects** opens the engineering showcase (`https://santiwari07.github.io/`).
+- **Email me** opens the default mail client via `mailto:`.
+- **Proof of Work** links to Wokwi, Zenodo, LeetCode, and Kaggle.
 
-All links, contact downloads, and the inline QR work without JavaScript. Client-side JS (`assets/card.js`) is limited to hiding broken portrait images if loading fails.
+All links work without JavaScript. Client-side JS (`assets/card.js`) only hides the portrait if it fails to load. The build still generates standalone vCard and QR files for use outside the page.
 
 ## Preview
 

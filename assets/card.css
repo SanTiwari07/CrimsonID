@@ -156,6 +156,7 @@ button, input { font: inherit; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: .5rem;
   min-height: 3rem;
   padding: .5rem .25rem;
   border: 1px solid var(--control);
@@ -170,12 +171,15 @@ button, input { font: inherit; }
   transition: background-color 120ms ease, border-color 120ms ease;
 }
 .action-primary {
-  gap: .5rem;
   min-height: 3.625rem;
   font-size: clamp(1rem, 4.8vw, 1.1875rem);
   background: var(--primary);
   color: #fff;
   border-color: var(--accent);
+}
+.action-social {
+  min-height: 3.25rem;
+  font-size: clamp(1rem, 4.4vw, 1.125rem);
 }
 .action-portfolio {
   grid-column: 1 / -1;
@@ -186,12 +190,8 @@ button, input { font: inherit; }
 .action:not(.action-primary):active { background: var(--raised); }
 .action-primary:active { background: #961222; }
 
-.directory { min-width: 0; margin-top: 1.5rem; }
-.directory-section { border-top: 1px solid var(--line); padding-top: .7rem; margin-top: .9rem; }
-.directory-section:first-child { border-color: var(--accent); margin-top: 0; }
-.directory-section h2 { margin-bottom: .35rem; }
-#profile-qr { text-align: center; }
-.profile-qr { display: block; width: min(200px, 100%); height: auto; margin: .65rem auto 0; background: #fff; }
+.directory { min-width: 0; margin-top: 1.5rem; border-top: 1px solid var(--accent); padding-top: .7rem; }
+.directory h2 { margin-bottom: .35rem; }
 
 .link-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .8rem; }
 .link-entry {
@@ -221,8 +221,9 @@ button, input { font: inherit; }
 }
 
 @media (min-width: 50rem) {
-  .layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); padding-top: 1.25rem; }
-  .identity, .directory { margin-top: 0; padding-top: 0; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: clamp(2rem, 5vw, 5rem); padding-top: 1.25rem; }
+  .identity { grid-row: 1 / 3; padding-top: 0; }
+  .actions { margin-top: 0; }
   .identity-lead { min-height: 13rem; }
   .portrait { width: min(40%, 180px); }
   .identity h1 { font-size: clamp(3rem, 6.35vw, 6rem); }
